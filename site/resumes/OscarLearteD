@@ -1,0 +1,117 @@
+#
+# Be aware that even a small syntax error here can lead to failures in output
+#
+
+template: "online-cv"
+skin: "black"
+
+# Personal Information
+basic_info:
+
+    # Your full name
+    first_name: Óscar
+    last_name: Learte
+    
+    # Define yourself in 4-5 words
+    motto: I like understanding inputs
+    
+    # Focus
+    focus: Improving teams and outputs
+    
+    # You have 1 paragraph to make a great impression, summarize your career
+    summary: |
+      Agile Coach with over 6 years of experience leading Agile transformations in tech-driven environments. Proven expertise in scaling frameworks (Nexus, SAFe, LeSS), team facilitation, and performance metrics. Strong technical background (Python, SQL, AWS), with hands-on collaboration alongside development teams.
+    
+    # Your profile picture URL
+    # If you don't have it as a URL you can place the picture inside /static/profile-images/ and the generated link will be http://sep.breatheco.de/static/profile-images/<your file name>
+    avatar: https://media.licdn.com/dms/image/v2/D4D03AQEZt8XcKxQrXQ/profile-displayphoto-shrink_200_200/B4DZWvjI1gH4AY-/0/1742406979781?e=1759968000&v=beta&t=CaXVrOaC8pnCxZeRYt7X8iHVuHHCfTYjbStUzmGckAY
+
+    # Contact Information
+    email: olearted@gmail.com
+    phone: 0034 678 346 880
+    linkedin: https://www.linkedin.com/in/oscar-learte/
+    
+    #
+    # ******** IMPORTANT *******
+    # This github username will be used to generate your public profile URL like this: http://sep.breatheco.de/sharu725
+    github: OscarLearteD
+    
+
+    # Languages you speak, levels include: Native, Professional
+    languages:
+      - idiom: English
+        level: Native
+
+      - idiom: Spanish
+        level: Native
+
+    # Interests or hobbies
+    interests:
+      - item: Gym
+
+      - item: Snowboarding
+
+      - item: Cooking
+
+# Your previous education
+education:
+    - degree: Executive MBA
+      university: EAE Business School
+      # optional
+      university_logo: https://media.licdn.com/dms/image/v2/D4D0BAQEyrnR_kpYuWQ/company-logo_200_200/company-logo_200_200/0/1733912650683/eae_business_school_logo?e=1759968000&v=beta&t=wn7EVHIaI7-aW8VzIVMBbUdrNT5fmM7fA5JG1Os8fy0
+      time: 2024 - Present
+      details: |
+        Currently pursuing an MBA with a focus on Innovation & Digital Transformation, combining strategic management knowledge with practical applications in business agility, leadership, and data-driven decision-making. The program strengthens skills in global business strategy, organizational change, and financial analysis to drive growth in dynamic environments.
+
+          - Specialized in innovation, agile methodologies, and digital transformation initiatives.
+          - Developed cross-functional management skills with a strong financial and strategic foundation.
+
+
+# Your previous job experiences or volunteer
+experiences:
+    - role: Agile Coach
+      time: 2024 - Present
+      company: Autentia by Izertis, Madrid
+      # optional
+      company_logo: https://media.licdn.com/dms/image/v2/D4D0BAQFNEtt4EKczhw/company-logo_200_200/company-logo_200_200/0/1707392903462/autentia_by_izertis_logo?e=1759968000&v=beta&t=HKibbmxCoweao2mBq1U32oB5a68ixC8CyK_7FOPZWtc
+      details: |
+
+          - Led Agile scaling initiatives (Nexus, SAFe), improving delivery speed by over 30% across crossfunctional teams.
+          - Implemented performance metrics and visual management, reducing cycle times by 25%.
+
+    - role: Product Manager
+      time: 2023 - 2024
+      company: Makro, Madrid
+      # optional
+      company_logo: https://media.licdn.com/dms/image/v2/D4D0BAQEuyKiWn7O-xA/company-logo_200_200/B4DZVrGlSoGkAI-/0/1741258642925/makroespaa_logo?e=1759968000&v=beta&t=q7GVApkFcAJJ0z3f-oSL5UGe-uW5HFkqU9_jtC5Z91M
+      details: |
+
+          - Managed complex projects and programs, applying Agile methodologies to optimize processesand improve value delivery.
+          - Led cross-functional project coordination, ensuring alignment with strategic goals and fosteringcollaboration between departments.
+
+    - role: Scrum Master
+      time: 2022 - 2023
+      company: Scalefast, Madrid
+      # optional
+      company_logo: https://media.licdn.com/dms/image/v2/C560BAQF2cWdzx2sluw/company-logo_200_200/company-logo_200_200/0/1659050146010/scalefast_logo?e=1759968000&v=beta&t=YV2sAINsvsPi7NquWllJM-po3zhNLFnfZvAmAAk6n7A
+      details: |
+
+          - Coached and coordinated development teams using Agile methodologies (Scrum, Kanban),improving software quality and delivery.
+          - Manage multiple scrum teams simultaneously, ensuring timely delivery of project milestones.
+
+skills:
+    toolset:
+      - name: Agile
+        level: 90%
+
+      - name: Negotiation
+        level: 80%
+
+      - name: Python
+        level: 50%
+
+      - name: AWS & Azure
+        level: 50%
+
+      - name: Kubernetes
+        level: 40%
